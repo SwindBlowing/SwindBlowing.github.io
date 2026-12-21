@@ -259,6 +259,10 @@ h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 48px; he
 
 /* footer */
 .site-footer { padding-top: 30px; padding-bottom: 40px; color: var(--faint); font-size: 0.85rem; }
+/* visitor map (MapMyVisitors): the widget takes the width of its parent box, height = width / 2.04 */
+.visitor-map { display: flex; justify-content: center; margin: 0 0 18px; }
+.visitor-map-box { width: 300px; max-width: 100%; }
+.visitor-map-box img { display: block; max-width: 100%; height: auto; }
 .site-footer > p { margin: 0; padding-top: 16px; border-top: 1px solid var(--border); }
 .site-footer a { color: var(--muted); }
 
