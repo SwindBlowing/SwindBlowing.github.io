@@ -46,7 +46,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css?v=20261222b">
+  <link rel="stylesheet" href="stylesheet.css?v=20261222c">
 </head>
 <body>
   <header class="topbar">
@@ -306,11 +306,18 @@
 
   <footer class="container site-footer">
     <div class="visitor-map" aria-label="Visitor map">
-      <div class="visitor-map-box">
+      <div class="visitor-map-box" id="visitor-map" title="Visitor statistics (opens in a new tab)">
         <!-- PulseMaps (LiveTrafficFeed): a dot per visitor location, colours matched to the old MapMyVisitors map -->
         <script type="text/javascript" src="//cdn.livetrafficfeed.com/static/pulse-maps/live.js?s=300&amp;ar=1&amp;root=0&amp;sea=4074a8&amp;land=ffffff&amp;mtc=ffffff&amp;hl=ff0000&amp;hm=e60000&amp;hh=b30000&amp;dn=ffffff&amp;df=ff0000&amp;dk=000000&amp;mv=436e410b8ca0d4b8" async="async"></script><noscript><a href="https://livetrafficfeed.com/pulse-maps">Free Pulse Maps</a></noscript>
       </div>
     </div>
+    <script>
+      /* the map itself is a canvas with no link: open its statistics page when it is clicked (its own header links keep working) */
+      document.getElementById('visitor-map').addEventListener('click', function (e) {
+        if (e.target.closest('a')) return;
+        window.open('https://livetrafficfeed.com/live/swindblowing.github.io', '_blank', 'noopener');
+      });
+    </script>
     <p>Last updated: December 2026 &middot; Design adapted from <a href="https://aronwang02.github.io/" target="_blank" rel="noopener">Chengzhong Wang</a>&rsquo;s homepage</p>
   </footer>
   <script>
