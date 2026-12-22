@@ -259,7 +259,7 @@ h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 48px; he
 
 /* footer */
 .site-footer { padding-top: 30px; padding-bottom: 40px; color: var(--faint); font-size: 0.85rem; }
-/* visitor map (Supercounters): its script draws a 298×149 map with a dot per visitor */
+/* visitor map (PulseMaps by LiveTrafficFeed): its script draws a map up to 300px wide with a dot per visitor location */
 .visitor-map { display: flex; justify-content: center; margin: 0 0 18px; }
 .visitor-map-box { width: 300px; max-width: 100%; }
 .site-footer > p { margin: 0; padding-top: 16px; border-top: 1px solid var(--border); }
